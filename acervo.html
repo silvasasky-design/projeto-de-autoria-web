@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acervo | Museu de Caicó</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/acervo.js" defer></script>
+    <script src="js/imagens.js" defer></script>
+</head>
+<body>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+    <header>
+        <div class="topo">
+            <a class="marca" href="index.html">MUSEU <span>DE CAICÓ</span></a>
+            <nav aria-label="Menu principal">
+                <a href="index.html">Início</a>
+                <a href="historia.html">História</a>
+                <a href="acervo.html" aria-current="page">Acervo</a>
+                <a href="participar.html">Participar</a>
+            </nav>
+        </div>
+    </header>
+    <main id="conteudo">
+        <p class="rotulo">02 / EXPOSIÇÕES</p>
+        <h1>Acervo digital</h1>
+        <p>Os cartões abaixo são referências educativas, não um inventário oficial de peças de museu. As imagens são ilustrações.</p>
+        <section>
+            <h2>Referências culturais</h2>
+            <div class="colecao">
+            <article class="cartao">
+                <span class="etiqueta">ARQUITETURA</span>
+                <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Catedral_Caic%C3%B3_RN_02.jpg/960px-Catedral_Caic%C3%B3_RN_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20241123000402" alt="Ilustração de Catedral de Sant’Ana" data-fallback="imagens/igreja.svg">
+                <div class="interior">
+                    <h3>Catedral de Sant’Ana</h3>
+                    <p>Referência religiosa e arquitetônica da cidade.</p>
+                </div>
+            </article>
+            <article class="cartao">
+                <span class="etiqueta">ARTESANATO</span>
+                <img src="https://tse3.mm.bing.net/th/id/OIP.FV1C46mde9h5zMI7IhwYnwHaE7?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Ilustração de Bordados" data-fallback="imagens/bordado.svg">
+                <div class="interior">
+                    <h3>Bordados</h3>
+                    <p>Exemplo de saber artesanal associado à identidade seridoense.</p>
+                </div>
+            </article>
+            <article class="cartao">
+                <span class="etiqueta">MEMÓRIA</span>
+                <img src="https://3.bp.blogspot.com/-cvsUVb7b9aQ/TrrjIHFbvGI/AAAAAAAACqM/4JMJqepKBsc/s1600/dsc08089centro+caicodecada20.jpg" alt="Ilustração de Fotografias e documentos" data-fallback="imagens/memoria.svg">
+                <div class="interior">
+                    <h3>Fotografias e documentos</h3>
+                    <p>Registros que permitem investigar mudanças na paisagem e na vida social.</p>
+                </div>
+            </article>
+            <article class="cartao">
+                <span class="etiqueta">TRADIÇÃO</span>
+                <img src="https://tipicolocal.com.br/storage/noticias/XtQB1BXUBRya9IlVEogGKjWbf2xqZuuKiJk0SCb0.jpeg" alt="Ilustração de Festa de Sant’Ana" data-fallback="imagens/festa.svg">
+                <div class="interior">
+                    <h3>Festa de Sant’Ana</h3>
+                    <p>Celebração reconhecida nacionalmente pelo Iphan em 2010.</p>
+                </div>
+            </article>
+            <article class="cartao">
+                <span class="etiqueta">TERRITÓRIO</span>
+                <img src="https://ciclovivo.com.br/wp-content/uploads/2022/02/Geoparque-Serido-ciclovivo4-768x576.jpg" alt="Ilustração de Paisagem do Seridó" data-fallback="imagens/cidade.svg">
+                <div class="interior">
+                    <h3>Paisagem do Seridó</h3>
+                    <p>O ambiente sertanejo inspira narrativas sobre pertencimento e modos de vida.</p>
+                </div>
+            </article>
+            <article class="cartao">
+                <span class="etiqueta">GASTRONOMIA</span>
+                <img src="https://img.magnific.com/fotos-premium/carne-de-sol-com-queijo-de-coalho-comida-da-regiao-nordeste-do-brasil-bife-salgado-brasileiro_491130-3604.jpg" alt="Ilustração de Culinária regional" data-fallback="imagens/comida.svg">
+                <div class="interior">
+                    <h3>Culinária regional</h3>
+                    <p>Receitas e modos de preparo transmitem conhecimentos familiares.</p>
+                </div>
+            </article>
+            </div>
+        </section>
+        <section class="painel">
+            <h2>Acervo da comunidade</h2>
+            <label for="busca">Pesquisar contribuições</label>
+            <input id="busca" type="search" placeholder="Nome, categoria ou descrição">
+            <p id="resultado" role="status"></p>
+            <div id="lista-acervo" class="colecao"></div>
+            <a class="botao" href="participar.html">Adicionar ou editar registros</a>
+        </section>
+    </main>
+    <footer>
+        <p>Museu de Caicó · Memória do Seridó</p>
+        <p>Projeto escolar independente, sem vínculo com instituições museológicas.</p>
+    </footer>
+</body>
+</html>

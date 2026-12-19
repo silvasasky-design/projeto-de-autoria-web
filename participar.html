@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Participar | Museu de Caicó</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/participar.js" defer></script>
+</head>
+<body>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+    <header>
+        <div class="topo">
+            <a class="marca" href="index.html">MUSEU <span>DE CAICÓ</span></a>
+            <nav aria-label="Menu principal">
+                <a href="index.html">Início</a>
+                <a href="historia.html">História</a>
+                <a href="acervo.html">Acervo</a>
+                <a href="participar.html" aria-current="page">Participar</a>
+            </nav>
+        </div>
+    </header>
+    <main id="conteudo">
+        <p class="rotulo">03 / MUSEU PARTICIPATIVO</p>
+        <h1>Sua história faz parte daqui.</h1>
+        <p>Cadastre uma memória, edite suas contribuições e personalize o painel de boas-vindas. Os dados são locais, não publicados na internet.</p>
+        <section class="duas-colunas">
+            <form id="form-acervo" class="painel">
+                <h2 id="titulo-form">Adicionar ao acervo</h2>
+                <label for="nome">Título da contribuição</label>
+                <input id="nome" required maxlength="80" placeholder="Ex.: Fotografia da praça">
+                <label for="categoria">Categoria</label>
+                <select id="categoria">
+                    <option>Fotografia</option><option>Objeto</option><option>Relato</option><option>Tradição</option><option>Documento</option>
+                </select>
+                <label for="epoca">Época ou data (opcional)</label>
+                <input id="epoca" maxlength="50" placeholder="Ex.: década de 1980">
+                <label for="descricao">Descrição</label>
+                <textarea id="descricao" required maxlength="800" rows="5" placeholder="Conte a história desta memória"></textarea>
+                <label for="foto">Imagem opcional (PNG, JPEG ou WebP; até 500 KB)</label>
+                <input id="foto" type="file" accept="image/png,image/jpeg,image/webp">
+                <button id="salvar" type="submit">Adicionar contribuição</button>
+                <button id="cancelar" class="secundario" type="button" hidden>Cancelar edição</button>
+                <p id="mensagem" role="status"></p>
+            </form>
+            <section class="painel">
+                <h2>Minhas contribuições</h2>
+                <p>Você pode alterar ou excluir os registros que adicionou.</p>
+                <div id="minhas-contribuicoes"></div>
+            </section>
+        </section>
+        <section>
+            <h2>Personalize o painel do museu</h2>
+            <div class="duas-colunas">
+                <section class="painel">
+                    <label for="fundo">Cor de fundo</label>
+                    <select id="fundo">
+                        <option value="#f5e6cc">Areia (inicial)</option>
+                        <option value="#dce9d5">Verde claro</option>
+                        <option value="#dceaf5">Azul claro</option>
+                        <option value="#f8e0d9">Terracota clara</option>
+                    </select>
+                    <label for="titulo-painel">Título do painel</label>
+                    <input id="titulo-painel" maxlength="60" placeholder="Memórias de Caicó">
+                    <button id="destaque" type="button">Destacar texto</button>
+                    <button id="restaurar" type="button" class="secundario">Restaurar aparência</button>
+                    <p id="estado" role="status"></p>
+                </section>
+                <section class="painel">
+                    <article id="alvo">
+                        <p class="rotulo">MURAL DO VISITANTE</p>
+                        <h3 id="titulo-mural">Memórias de Caicó</h3>
+                        <p>O patrimônio vive quando compartilhamos nossas histórias.</p>
+                    </article>
+                </section>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>Museu de Caicó · Memória do Seridó</p>
+        <p>Projeto escolar independente, sem vínculo com instituições museológicas.</p>
+    </footer>
+</body>
+</html>
